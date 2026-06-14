@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Large Data & Binary Files
+synthetic_transactions.csv
+outputs/
+*.xlsx
+*.xlsb
+*.zip
+*.pdf
+*.png
+*.jpg
